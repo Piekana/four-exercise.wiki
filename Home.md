@@ -5,4 +5,4 @@ This is the start!
 #Unit testing
 ## Problem
 "Caused by: java.lang.RuntimeException: build\intermediates\bundles\debug\AndroidManifest.xml not found or not a file"
-- Remember to add "\app" to your working directory path when using Robolectric
+- Run->Debug Configurations -> JUnit -> MyTestName -> Add "\app" to your working directory path when using Robolectric
