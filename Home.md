@@ -3,4 +3,6 @@ Welcome to the four-exercise wiki!
 This is the start!
 
 #Unit testing
-Remember to add "\app" to your working directory path when using Robolectric
+## Problem
+"Caused by: java.lang.RuntimeException: build\intermediates\bundles\debug\AndroidManifest.xml not found or not a file"
+- Remember to add "\app" to your working directory path when using Robolectric
